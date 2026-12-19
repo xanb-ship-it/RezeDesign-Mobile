@@ -1,8 +1,8 @@
 {
-  "versionName": "5.0.0 Alpha",
-  "versionCode": 1048,
-  "minSupportedVersionCode": 1048,
-  "notes": "QQ群聊1051669349\n本次是Alpha版本更新，有bug很正常。\n更新内容：换头插件、布料解算、AI能力增强，还有一些太牛逼了不说了。\n有bug进群反馈就行。",
+  "versionName": "5.0.1",
+  "versionCode": 1049,
+  "minSupportedVersionCode": 1049,
+  "notes": "QQ群聊1051669349\n尝试修复无法导入动作问题，和AI 上下文卡住",
   "apkUrl": "https://drive.uc.cn/s/909f352af86b4",
   "downloadUrl": "https://drive.uc.cn/s/909f352af86b4"
 }
